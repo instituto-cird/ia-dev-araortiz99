@@ -71,6 +71,20 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia | Ejecutar las mediciones y solicitar revisión del PR antes de entregar. La recomendación de modelo queda pendiente de validación personal. |
 | Commit o pull request | Rama lab1/comparar-modelos, comparación de LegacyPay. |
 
+### Entrada 003 · Lab 1 · Auditoría de dependencias
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-18 |
+| Herramienta | ChatGPT con Codex |
+| Nivel de autonomía | 2, colaborador |
+| Para qué se usó | Diagnosticar el fallo de pip-audit en el [PR #2](https://github.com/instituto-cird/ia-dev-araortiz99/pull/2). |
+| Qué hizo la IA | Revisó el registro de CI, identificó la fecha fija para filelock y propuso volver al plazo general de siete días. |
+| Qué hubo que corregir o rehacer | La primera actualización solo cambió opentelemetry-api. La participante retiró la excepción de filelock y repitió la resolución localmente. |
+| Cómo se verificó | uv lock --check validó los 91 paquetes. Solo cambiaron las versiones de filelock (4.2.4 a 4.5.1) y opentelemetry-api (1.45.1 a 1.46.1). |
+| Qué decisión fue propia | Aplicar la actualización en la terminal local y conservar el PR abierto para revisar los cambios. |
+| Commit o pull request | [PR #2](https://github.com/instituto-cird/ia-dev-araortiz99/pull/2) |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
