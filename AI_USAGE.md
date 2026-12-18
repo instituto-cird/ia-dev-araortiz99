@@ -43,6 +43,20 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia | Ej.: «Elegí utilizar Git Bash como alternativa a instalar WSL, revisé el resultado de las verificaciones y comprobé que .env no se incluya en los cambios del repositorio.» |
 | Commit o pull request | (se completa después de abrir el pull request) |
 
+### Entrada 001 · Lab 1 · Preparación y pruebas
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-18 |
+| Herramienta | ChatGPT con Codex |
+| Nivel de autonomía | 4, aprobador durante la preparación |
+| Para qué se usó | Revisar la rúbrica, preparar la rama y verificar el kit oficial de CIRD. |
+| Qué hizo la IA | Incorporó los cinco archivos del kit en una copia aislada basada en main y ejecutó Ruff y pytest con el entorno local del curso. |
+| Qué hubo que corregir o rehacer | Al fallar la clonación local se restauró main en una copia independiente. El entorno aislado no pudo resolver openrouter.ai. |
+| Cómo se verificó | Git ignora .env. Pasaron las 5 pruebas del kit y las 42 de la suite, con 100 % de cobertura de app. Ruff sin errores. Las pruebas usan respuestas simuladas. |
+| Qué decisión fue propia | Solicitar acompañamiento paso a paso y evaluar el trabajo contra la rúbrica completa. |
+| Commit o pull request | Rama lab1/comparar-modelos, preparación previa a las mediciones. |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
