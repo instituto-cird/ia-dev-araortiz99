@@ -46,9 +46,9 @@ required-version = ">=0.13.4"
 exclude-newer = "7 days"
 # Excepciones explícitas para parches de seguridad que se necesitaban antes de
 # cumplir los 7 días. Agregar o quitar una excepción es una decisión documentada.
-exclude-newer-package = { certifi = "2026-10-22T00:00:00Z", streamlit = "2026-10-22T00:00:00Z", filelock = "2026-10-22T00:00:00Z" }
+exclude-newer-package = { certifi = "2026-10-22T00:00:00Z", streamlit = "2026-10-22T00:00:00Z" }
 # certifi: CA eMudhra/emSign · streamlit 1.66.1: primera que acepta pillow 13
-# filelock 4.2.1+: parche de CVEs (transitiva de pip-audit)
+# Lab 1: filelock vuelve al plazo general de 7 días para admitir parches posteriores al 22/10.
 
 [tool.ruff]
 line-length = 88

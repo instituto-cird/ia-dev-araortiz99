@@ -43,6 +43,48 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia | Ej.: «Elegí utilizar Git Bash como alternativa a instalar WSL, revisé el resultado de las verificaciones y comprobé que .env no se incluya en los cambios del repositorio.» |
 | Commit o pull request | (se completa después de abrir el pull request) |
 
+### Entrada 001 · Lab 1 · Preparación y pruebas
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-18 |
+| Herramienta | ChatGPT con Codex |
+| Nivel de autonomía | 4, aprobador durante la preparación |
+| Para qué se usó | Revisar la rúbrica, preparar la rama y verificar el kit oficial de CIRD. |
+| Qué hizo la IA | Incorporó los cinco archivos del kit en una copia aislada basada en main y ejecutó Ruff y pytest con el entorno local del curso. |
+| Qué hubo que corregir o rehacer | Al fallar la clonación local se restauró main en una copia independiente. El entorno aislado no pudo resolver openrouter.ai. |
+| Cómo se verificó | Git ignora .env. Pasaron las 5 pruebas del kit y las 42 de la suite, con 100 % de cobertura de app. Ruff sin errores. Las pruebas usan respuestas simuladas. |
+| Qué decisión fue propia | Solicitar acompañamiento paso a paso y evaluar el trabajo contra la rúbrica completa. |
+| Commit o pull request | Rama lab1/comparar-modelos, preparación previa a las mediciones. |
+
+### Entrada 002 · Lab 1 · Medición y análisis
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-18 |
+| Herramienta | ChatGPT con Codex |
+| Nivel de autonomía | 2, colaborador |
+| Para qué se usó | Acompañar la ejecución en PowerShell y contrastar los resultados con la rúbrica. |
+| Qué hizo la IA | Propuso los comandos, verificó 60 filas, redactó DECISION.md y preparó el PR. |
+| Qué hubo que corregir o rehacer | La conexión aislada falló. La participante configuró OpenRouter y ejecutó las corridas en su PC. Se distinguió la diferencia de categoría en R19 de la diferencia de confianza en R18. |
+| Cómo se verificó | Cruce por ID con reclamos.csv, recálculo de aciertos, confianza, tiempos, tokens y los 9 escalamientos. Ruff conforme y 42 pruebas aprobadas. |
+| Qué decisión fue propia | Ejecutar las mediciones y solicitar revisión del PR antes de entregar. La recomendación de modelo queda pendiente de validación personal. |
+| Commit o pull request | Rama lab1/comparar-modelos, comparación de LegacyPay. |
+
+### Entrada 003 · Lab 1 · Auditoría de dependencias
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-18 |
+| Herramienta | ChatGPT con Codex |
+| Nivel de autonomía | 2, colaborador |
+| Para qué se usó | Diagnosticar el fallo de pip-audit en el [PR #2](https://github.com/instituto-cird/ia-dev-araortiz99/pull/2). |
+| Qué hizo la IA | Revisó el registro de CI, identificó la fecha fija para filelock y propuso volver al plazo general de siete días. |
+| Qué hubo que corregir o rehacer | La primera actualización solo cambió opentelemetry-api. La participante retiró la excepción de filelock y repitió la resolución localmente. |
+| Cómo se verificó | uv lock --check validó los 91 paquetes. Solo cambiaron las versiones de filelock (4.2.4 a 4.5.1) y opentelemetry-api (1.45.1 a 1.46.1). |
+| Qué decisión fue propia | Aplicar la actualización en la terminal local y conservar el PR abierto para revisar los cambios. |
+| Commit o pull request | [PR #2](https://github.com/instituto-cird/ia-dev-araortiz99/pull/2) |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
