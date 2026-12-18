@@ -57,6 +57,20 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia | Solicitar acompañamiento paso a paso y evaluar el trabajo contra la rúbrica completa. |
 | Commit o pull request | Rama lab1/comparar-modelos, preparación previa a las mediciones. |
 
+### Entrada 002 · Lab 1 · Medición y análisis
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-18 |
+| Herramienta | ChatGPT con Codex |
+| Nivel de autonomía | 2, colaborador |
+| Para qué se usó | Acompañar la ejecución en PowerShell y contrastar los resultados con la rúbrica. |
+| Qué hizo la IA | Propuso los comandos, verificó 60 filas, redactó DECISION.md y preparó el PR. |
+| Qué hubo que corregir o rehacer | La conexión aislada falló. La participante configuró OpenRouter y ejecutó las corridas en su PC. Se distinguió la diferencia de categoría en R19 de la diferencia de confianza en R18. |
+| Cómo se verificó | Cruce por ID con reclamos.csv, recálculo de aciertos, confianza, tiempos, tokens y los 9 escalamientos. Ruff conforme y 42 pruebas aprobadas. |
+| Qué decisión fue propia | Ejecutar las mediciones y solicitar revisión del PR antes de entregar. La recomendación de modelo queda pendiente de validación personal. |
+| Commit o pull request | Rama lab1/comparar-modelos, comparación de LegacyPay. |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
